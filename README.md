@@ -120,7 +120,7 @@ La comparaison porte sur la possibilité de reproduire l’analyse. Elle ne perm
 
 Les fichiers relèvent de la [Licence Ouverte 2.0](https://github.com/etalab/licence-ouverte/blob/master/LO.md). Les calculs suivent le [dictionnaire BCE/INPI](<https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/ratios_inpi_bce>) des [ratios financiers](https://www.data.gouv.fr/datasets/ratios-financiers-bce-inpi).
 
-Réutilisation indépendante des fichiers français identifiés dans le tableau, sans caution officielle. La licence autorise la copie, la transformation, la diffusion et l’usage commercial avec attribution et date de mise à jour. Le dépôt présente des résultats agrégés. Tout traitement de données personnelles doit respecter le RGPD et tenir compte du dernier statut de diffusion indiqué par l’Insee. [Eurostat](https://ec.europa.eu/eurostat/help/copyright-notice) applique ses propres conditions. La licence des données ne fixe pas celle du code.
+Réutilisation indépendante des fichiers français identifiés dans le tableau, sans caution officielle. La licence autorise la copie, la transformation, la diffusion et l’usage commercial avec attribution et date de mise à jour. Le dépôt présente des résultats agrégés. Tout traitement de données personnelles doit respecter le RGPD et tenir compte du dernier statut de diffusion indiqué par l’Insee. [Eurostat](https://ec.europa.eu/eurostat/help/copyright-notice) applique ses propres conditions. La licence des données ne fixe pas celle du code : le code et les textes de ce dépôt sont sous [licence MIT](LICENSE).
 
 ## Reproduire et adapter
 
